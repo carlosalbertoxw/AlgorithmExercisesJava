@@ -16,9 +16,9 @@ class SumOfLeftLeavesTest {
         //   9   20
         //      /  \
         //     15   7
-        TreeNode root = new TreeNode(3,
-                new TreeNode(9),
-                new TreeNode(20, new TreeNode(15), new TreeNode(7)));
+        TreeNode root =
+                new TreeNode(
+                        3, new TreeNode(9), new TreeNode(20, new TreeNode(15), new TreeNode(7)));
 
         assertEquals(9 + 15, solution.sumOfLeftLeaves(root));
     }
@@ -37,9 +37,9 @@ class SumOfLeftLeavesTest {
     @Test
     void handlesLeftOnlyChain() {
         // 10 -> 5 -> 3 -> 2 (todos a la izquierda): la única hoja izquierda es 2.
-        TreeNode root = new TreeNode(10,
-                new TreeNode(5, new TreeNode(3, new TreeNode(2), null), null),
-                null);
+        TreeNode root =
+                new TreeNode(
+                        10, new TreeNode(5, new TreeNode(3, new TreeNode(2), null), null), null);
 
         assertEquals(2, solution.sumOfLeftLeaves(root));
     }

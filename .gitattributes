@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Se guarda siempre con CRLF, que es lo que espera CMD
+*.cmd -text

@@ -16,12 +16,12 @@ class TwoSumLessThanKTest {
     static Stream<Arguments> cases() {
         return Stream.of(
                 Arguments.of(new int[] {34, 23, 1, 24, 75, 33, 54, 8}, 60, 58), // 34 + 24
-                Arguments.of(new int[] {10, 20, 30, 40}, 50, 40),              // 10 + 30
-                Arguments.of(new int[] {1, 2, 3, 4, 5}, 7, 6),                  // 1 + 5 o 2 + 4
-                Arguments.of(new int[] {10, 20, 30}, 5, -1),                    // ningún par suma menos de 5
-                Arguments.of(new int[] {-1, 0, 2, 5, 8}, 7, 5),                 // 0 + 5 (con negativos)
-                Arguments.of(new int[] {5}, 10, -1),                            // un solo elemento
-                Arguments.of(new int[] {}, 10, -1));                            // arreglo vacío
+                Arguments.of(new int[] {10, 20, 30, 40}, 50, 40), // 10 + 30
+                Arguments.of(new int[] {1, 2, 3, 4, 5}, 7, 6), // 1 + 5 o 2 + 4
+                Arguments.of(new int[] {10, 20, 30}, 5, -1), // ningún par suma menos de 5
+                Arguments.of(new int[] {1, 1, 1, 1}, 3, 2), // valores repetidos
+                Arguments.of(new int[] {5}, 10, -1), // un solo elemento
+                Arguments.of(new int[] {}, 10, -1)); // arreglo vacío
     }
 
     @ParameterizedTest
