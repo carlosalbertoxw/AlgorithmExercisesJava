@@ -19,5 +19,8 @@ jobs:
           java-version: 25
           cache: maven
 
+      - name: Format
+        run: ./mvnw -B spotless:check
+
       - name: Test
         run: ./mvnw -B test

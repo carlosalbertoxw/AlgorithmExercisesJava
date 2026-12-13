@@ -12,8 +12,9 @@ import java.util.Arrays;
 public class TwoSumLessThanK {
 
     /**
-     * Devuelve la suma máxima de dos elementos distintos que sea menor que {@code k},
-     * o -1 si no existe tal par. No modifica el arreglo de entrada.
+     * Devuelve la suma máxima de dos elementos distintos que sea menor que {@code k}, o -1 si no
+     * existe tal par. No modifica el arreglo de entrada. Supone enteros positivos (nums[i] ≥ 1),
+     * como indica el problema.
      */
     public int twoSumLessThanK(int[] nums, int k) {
         int[] sorted = nums.clone();
